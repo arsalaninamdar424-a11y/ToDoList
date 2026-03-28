@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Top Section -->
+    <div class="top">
+        <small id="date">28 Mar 2026</small>
+        <button class="add-btn">Add New</button>
+        <h2>Today</h2>
+        <small id="taskCount">6 Tasks</small>
+
+        <div class="dates">
+            <div class="date active">29<br>Mon</div>
+            <div class="date">30<br>Tue</div>
+            <div class="date">31<br>Wed</div>
+            <div class="date">1<br>Thu</div>
+        </div>
+    </div>
+
+    <!-- Tasks -->
+    <div class="tasks" id="taskList">
+        <h3>My Tasks</h3>
+
+        <div class="task">
+            <div>
+                Yoga
+                <span>6:00 - 7:00</span>
+            </div>
+            <div class="checkbox"></div>
+        </div>
+
+        <div class="task active">
+            <div>
+                Study
+                <span>9:00 - 10:00</span>
+            </div>
+            <div class="checkbox"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="fab" id="addTaskBtn">+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
